@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Arc&#39;s Cabin</title>
-  <icon>https://arc-meteor.github.io/img/favicon.png</icon>
+  <icon>https://cdn.jsdelivr.net/gh/Arc-Meteor/Arc-Meteor.github.io@images/img/favicon.png</icon>
   <subtitle>茫茫Web之中，相逢即是缘分</subtitle>
   <link href="https://arc-meteor.github.io/atom.xml" rel="self"/>
   
@@ -298,9 +298,9 @@
     
     <category term="开发" scheme="https://arc-meteor.github.io/tags/%E5%BC%80%E5%8F%91/"/>
     
-    <category term="总结" scheme="https://arc-meteor.github.io/tags/%E6%80%BB%E7%BB%93/"/>
-    
     <category term="技术" scheme="https://arc-meteor.github.io/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+    <category term="总结" scheme="https://arc-meteor.github.io/tags/%E6%80%BB%E7%BB%93/"/>
     
   </entry>
   
@@ -426,9 +426,9 @@
     
     <category term="开发" scheme="https://arc-meteor.github.io/tags/%E5%BC%80%E5%8F%91/"/>
     
-    <category term="总结" scheme="https://arc-meteor.github.io/tags/%E6%80%BB%E7%BB%93/"/>
-    
     <category term="技术" scheme="https://arc-meteor.github.io/tags/%E6%8A%80%E6%9C%AF/"/>
+    
+    <category term="总结" scheme="https://arc-meteor.github.io/tags/%E6%80%BB%E7%BB%93/"/>
     
   </entry>
   
